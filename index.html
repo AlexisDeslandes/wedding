@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mariage d'Eva & Alexis — 26 Août 2028</title>
+  <meta name="description" content="Site officiel du mariage d'Eva et Alexis. Programme, informations pratiques, liste de mariage et confirmation de présence (RSVP).">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">Eva & Alexis</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu de navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#invitation" class="nav-link">Invitation</a>
+        <a href="#programme" class="nav-link">Programme</a>
+        <a href="#histoire" class="nav-link">Notre Histoire</a>
+        <a href="#infos" class="nav-link">Infos Pratiques</a>
+        <a href="#cadeaux" class="nav-link">Cagnotte & Voyage</a>
+        <a href="#rsvp" class="nav-link nav-btn">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero & Interactive Envelope Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-decorations">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Vous avez reçu une invitation</p>
+        <h1 class="hero-title">Eva & Alexis</h1>
+        <p class="hero-subtitle">Samedi 26 Août 2028</p>
+
+        <!-- Interactive Envelope -->
+        <div class="envelope-area" id="envelopeArea">
+          <div class="envelope-container" id="envelopeContainer">
+            <div class="envelope" id="envelope">
+              <!-- Top Flap -->
+              <div class="flap flap-top" id="flapTop"></div>
+              
+              <!-- Wax Seal -->
+              <div class="wax-seal" id="waxSeal" title="Cliquez pour ouvrir l'invitation" role="button" tabindex="0" aria-label="Briser le cachet de cire pour ouvrir l'enveloppe">
+                <div class="seal-inner">
+                  <span class="seal-initials">E &amp; A</span>
+                </div>
+                <div class="seal-shine"></div>
+              </div>
+
+              <!-- Sliding Letter Inside -->
+              <div class="envelope-letter" id="envelopeLetter">
+                <div class="letter-preview">
+                  <span class="preview-badge">Invitation</span>
+                  <p class="preview-names">Eva &amp; Alexis</p>
+                  <p class="preview-date">26 . 08 . 2028</p>
+                  <span class="preview-tap">Découvrir l'invitation</span>
+                </div>
+              </div>
+
+              <!-- Side and Bottom Flaps -->
+              <div class="flap flap-left"></div>
+              <div class="flap flap-right"></div>
+              <div class="flap flap-bottom"></div>
+            </div>
+          </div>
+          <p class="envelope-hint" id="envelopeHint">
+            <span class="hint-icon">✨</span> Touchez le cachet de cire pour ouvrir votre enveloppe
+          </p>
+        </div>
+
+        <div class="hero-actions" id="heroActions">
+          <a href="#invitation" class="btn btn-primary" id="openInvitationBtn">
+            Lire l'invitation complète ↓
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. La Carte d'Invitation -->
+    <section class="section invitation-section" id="invitation">
+      <div class="container">
+        <div class="invitation-card" id="mainInvitationCard">
+          <div class="card-border-outer">
+            <div class="card-border-inner">
+              <div class="card-ornament top-ornament">
+                <svg width="48" height="24" viewBox="0 0 48 24" fill="none">
+                  <path d="M24 0C24 8 16 12 0 12C16 12 24 16 24 24C24 16 32 12 48 12C32 12 24 8 24 0Z" fill="currentColor"/>
+                </svg>
+              </div>
+
+              <div class="card-header">
+                <p class="card-invitation-intro">
+                  « Eva et Alexis sont heureux de vous convier à la célébration de leur mariage. »
+                </p>
+                <h2 class="card-names">Eva &amp; Alexis</h2>
+                <div class="card-divider">
+                  <span>✦</span>
+                </div>
+                <p class="card-date-highlight">Samedi 26 Août 2028</p>
+              </div>
+
+              <!-- Countdown Timer -->
+              <div class="countdown-wrapper" id="countdown">
+                <div class="countdown-item">
+                  <span class="countdown-number" id="days">--</span>
+                  <span class="countdown-label">Jours</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                  <span class="countdown-number" id="hours">--</span>
+                  <span class="countdown-label">Heures</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                  <span class="countdown-number" id="minutes">--</span>
+                  <span class="countdown-label">Min</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-item">
+                  <span class="countdown-number" id="seconds">--</span>
+                  <span class="countdown-label">Sec</span>
+                </div>
+              </div>
+
+              <div class="card-love-message">
+                <p>« Nous avons hâte de célébrer ce moment magique et inoubliable à vos côtés ! 😍 »</p>
+              </div>
+
+              <div class="card-actions">
+                <a href="#programme" class="btn btn-outline">Découvrir le programme</a>
+                <a href="#rsvp" class="btn btn-primary">Confirmer ma présence</a>
+              </div>
+
+              <div class="card-ornament bottom-ornament">
+                <svg width="48" height="24" viewBox="0 0 48 24" fill="none">
+                  <path d="M24 0C24 8 16 12 0 12C16 12 24 16 24 24C24 16 32 12 48 12C32 12 24 8 24 0Z" fill="currentColor"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Programme Détaillé -->
+    <section class="section programme-section" id="programme">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag">Déroulement</span>
+          <h2 class="section-title">Le Programme</h2>
+          <p class="section-subtitle">Retrouvez les temps forts de notre week-end de célébration</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1: Mairie -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <span class="dot-icon">🏛️</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-time">14h00</span>
+              <h3 class="timeline-title">Mairie (Cérémonie Civile)</h3>
+              <p class="timeline-date">Samedi 26 Août 2028</p>
+              <p class="timeline-location">
+                📍 Mairie de [Nom de la Ville]<br>
+                <span class="text-muted">[Adresse complète de la Mairie]</span>
+              </p>
+              <p class="timeline-desc">
+                Rendez-vous sur le parvis dès 13h45 pour l'accueil des invités et le grand moment officiel.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 2: Cérémonie Laïque -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <span class="dot-icon">🌿</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-time">16h00</span>
+              <h3 class="timeline-title">Cérémonie Laïque</h3>
+              <p class="timeline-date">Samedi 26 Août 2028</p>
+              <p class="timeline-location">
+                📍 Domaine du [Nom du Château/Domaine]<br>
+                <span class="text-muted">[Adresse complète du Domaine]</span>
+              </p>
+              <p class="timeline-desc">
+                Échange de nos vœux et d'émotions partagées en plein air, sous les arbres centenaires.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 3: Vin d'honneur & Soirée -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <span class="dot-icon">🥂</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-time">À partir de 18h00</span>
+              <h3 class="timeline-title">Vin d’honneur &amp; Soirée</h3>
+              <p class="timeline-date">Samedi 26 Août 2028</p>
+              <p class="timeline-location">
+                📍 Orangerie du Domaine<br>
+                <span class="text-muted">Domaine du [Nom du Château/Domaine]</span>
+              </p>
+              <p class="timeline-desc">
+                Cocktail, ateliers gourmands, dîner festif suivi d'une nuit de fête jusqu'au bout de la nuit !
+              </p>
+            </div>
+          </div>
+
+          <!-- Item 4: Brunch -->
+          <div class="timeline-item">
+            <div class="timeline-dot">
+              <span class="dot-icon">☕</span>
+            </div>
+            <div class="timeline-card">
+              <span class="timeline-time">11h30</span>
+              <h3 class="timeline-title">Le Brunch du lendemain</h3>
+              <p class="timeline-date">Dimanche 27 Août 2028</p>
+              <p class="timeline-location">
+                📍 Dans les jardins du Domaine<br>
+                <span class="text-muted">Espace détente &amp; piscine</span>
+              </p>
+              <p class="timeline-desc">
+                Prolongeons la magie autour de gourmandises salées et sucrées pour clôturer ce week-end en douceur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Notre Histoire -->
+    <section class="section histoire-section" id="histoire">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag">Notre Chemin</span>
+          <h2 class="section-title">Notre Histoire</h2>
+          <p class="section-subtitle">Quelques lignes pour vous raconter les étapes de notre aventure</p>
+        </div>
+
+        <div class="story-grid">
+          <div class="story-image-column">
+            <div class="polaroid-wrapper">
+              <div class="polaroid-card">
+                <div class="polaroid-photo placeholder-photo">
+                  <div class="couple-art">
+                    <span class="art-heart">🤍</span>
+                    <span class="art-initials">Eva &amp; Alexis</span>
+                  </div>
+                </div>
+                <div class="polaroid-caption">
+                  « Le début de notre plus beau voyage... »
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-content-column">
+            <div class="story-chapter">
+              <span class="chapter-number">01</span>
+              <h3 class="chapter-title">La Rencontre</h3>
+              <p class="chapter-text">
+                Tout a commencé il y a quelques années lors d'un voyage improvisé... 
+                Un hasard de timing, des regards échangés et une complicité immédiate. 
+                Depuis ce premier jour, nous ne nous sommes plus quittés, partageant le même amour pour la découverte et la joie de vivre.
+              </p>
+            </div>
+
+            <div class="story-chapter">
+              <span class="chapter-number">02</span>
+              <h3 class="chapter-title">Les Aventures &amp; Le Quotidien</h3>
+              <p class="chapter-text">
+                Des milliers de kilomètres parcourus, des projets partagés, l'emménagement dans notre cocon 
+                et d'innombrables rires au quotidien. Ensemble, chaque petit moment devient une véritable aventure.
+              </p>
+            </div>
+
+            <div class="story-chapter">
+              <span class="chapter-number">03</span>
+              <h3 class="chapter-title">La Demande en Mariage</h3>
+              <p class="chapter-text">
+                C'est lors d'un coucher de soleil magique, au sommet d'une falaise surplombant la mer, 
+                qu'Alexis a posé la question tant attendue. Une émotion indescriptible, des larmes de bonheur et un grand « OUI ! » qui nous mène aujourd'hui jusqu'à vous.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Hébergements & Infos Pratiques -->
+    <section class="section infos-section" id="infos">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag">Organisation</span>
+          <h2 class="section-title">Hébergements &amp; Infos Pratiques</h2>
+          <p class="section-subtitle">Tout pour préparer votre venue et profiter pleinement du séjour</p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Hébergement 1 -->
+          <div class="info-card">
+            <div class="info-card-header">
+              <span class="info-icon">🏨</span>
+              <span class="badge-proximity">À 5 min</span>
+            </div>
+            <h3 class="info-card-title">Hôtel Les Glycines</h3>
+            <p class="info-card-desc">
+              Hôtel tout confort avec chambres spacieuses, petit-déjeuner gourmand et navette facilitée vers le Domaine.
+            </p>
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              Lien vers la réservation ↗
+            </a>
+          </div>
+
+          <!-- Hébergement 2 -->
+          <div class="info-card highlighted-card">
+            <div class="info-card-header">
+              <span class="info-icon">🏰</span>
+              <span class="badge-proximity badge-onsite">Sur place</span>
+            </div>
+            <h3 class="info-card-title">Chambres d'hôtes du Domaine</h3>
+            <p class="info-card-desc">
+              Possibilité de dormir directement au Domaine dans des suites de charme. Idéal pour profiter de la soirée jusqu'au matin !
+            </p>
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              Contact &amp; Réservation ↗
+            </a>
+          </div>
+
+          <!-- Hébergement 3 -->
+          <div class="info-card">
+            <div class="info-card-header">
+              <span class="info-icon">🏡</span>
+              <span class="badge-proximity">À 10 min</span>
+            </div>
+            <h3 class="info-card-title">Gîte de Charme</h3>
+            <p class="info-card-desc">
+              Gîte champêtre privatisable en groupe ou famille, situé au cœur des vignes dans un environnement paisible.
+            </p>
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              Lien Airbnb/Booking ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Practical transport & parking info -->
+        <div class="practical-tips">
+          <h3 class="tips-title">🚗 Transports &amp; Accès</h3>
+          <div class="tips-grid">
+            <div class="tip-item">
+              <span class="tip-icon">🅿️</span>
+              <div>
+                <strong>Parking privé gratuit :</strong>
+                <p>Un grand parking surveillé est à votre disposition à l'entrée du Domaine.</p>
+              </div>
+            </div>
+            <div class="tip-item">
+              <span class="tip-icon">🚕</span>
+              <div>
+                <strong>Taxis &amp; VTC partenaires :</strong>
+                <p>Une liste de chauffeurs locaux sera affichée pour vous reconduire en toute sérénité.</p>
+              </div>
+            </div>
+            <div class="tip-item">
+              <span class="tip-icon">🤝</span>
+              <div>
+                <strong>Covoiturage :</strong>
+                <p>N'hésitez pas à vous regrouper entre proches pour les trajets Mairie - Domaine.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Liste de Mariage & Voyage de Noces -->
+    <section class="section cadeaux-section" id="cadeaux">
+      <div class="container">
+        <div class="section-heading text-center">
+          <span class="section-tag">Projets &amp; Rêves</span>
+          <h2 class="section-title">Liste de Mariage &amp; Voyage de Noces</h2>
+          <p class="section-subtitle">Merci du fond du cœur pour votre précieuse attention</p>
+        </div>
+
+        <div class="honeymoon-card">
+          <div class="honeymoon-grid">
+            <div class="honeymoon-visual">
+              <div class="destination-placeholder">
+                <div class="destination-badge">Lune de miel</div>
+                <div class="destination-scene">
+                  <span class="island-icon">🌴</span>
+                  <span class="destination-name">Polynésie Française</span>
+                  <span class="destination-sub">Lagons turquoise &amp; pilotis</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="honeymoon-text">
+              <h3 class="honeymoon-title">Notre Voyage de Noces</h3>
+              <p class="honeymoon-quote">
+                « Nous rêvons de nous envoler vers la Polynésie pour une lune de miel inoubliable au milieu des lagons turquoise... Un immense merci pour votre contribution à ce doux projet ! »
+              </p>
+              <div class="registry-box">
+                <p class="registry-message">
+                  « Votre présence est le plus beau des cadeaux. Si vous souhaitez participer à nos futurs projets, vous trouverez notre liste ici : »
+                </p>
+                <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-registry">
+                  🎁 Accéder à la liste de mariage / Cagnotte en ligne ↗
+                </a>
+                <span class="registry-note">Plateforme sécurisée (Millemercis, Leetchi ou Zankyou)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Questionnaire de Présence (RSVP) -->
+    <section class="section rsvp-section" id="rsvp">
+      <div class="container max-w-lg">
+        <div class="section-heading text-center">
+          <span class="section-tag">Votre Réponse</span>
+          <h2 class="section-title">Confirmez votre Présence</h2>
+          <p class="section-subtitle">
+            Merci de bien vouloir répondre avant le <strong>1er Juin 2028</strong>
+          </p>
+        </div>
+
+        <div class="rsvp-card">
+          <form id="rsvpForm" class="rsvp-form" novalidate>
+            <!-- Nom et prénom -->
+            <div class="form-group">
+              <label for="guestName" class="form-label">Prénom et Nom des invités <span class="required">*</span></label>
+              <input type="text" id="guestName" name="guestName" class="form-control" placeholder="Ex : Sophie & Thomas Martin" required>
+              <span class="form-error" id="nameError">Veuillez indiquer vos prénom et nom.</span>
+            </div>
+
+            <!-- Email / Téléphone pour contact -->
+            <div class="form-group">
+              <label for="guestContact" class="form-label">Adresse email ou téléphone <span class="required">*</span></label>
+              <input type="text" id="guestContact" name="guestContact" class="form-control" placeholder="Pour vous transmettre les détails" required>
+              <span class="form-error" id="contactError">Veuillez indiquer un moyen de contact.</span>
+            </div>
+
+            <!-- Présence au mariage -->
+            <div class="form-group">
+              <label class="form-label">Serez-vous présent(e) à notre mariage ? <span class="required">*</span></label>
+              <div class="radio-options-grid">
+                <label class="radio-card">
+                  <input type="radio" name="attendingWedding" value="yes" required checked>
+                  <span class="radio-card-content">
+                    <span class="radio-icon">🎉</span>
+                    <span class="radio-label">Sera présent(e) avec grand plaisir !</span>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="attendingWedding" value="no" required>
+                  <span class="radio-card-content">
+                    <span class="radio-icon">💌</span>
+                    <span class="radio-label">Ne pourra pas être présent(e)</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Présence au brunch -->
+            <div class="form-group" id="brunchGroup">
+              <label class="form-label">Serez-vous présent(e) au Brunch du dimanche ? <span class="required">*</span></label>
+              <div class="radio-options-grid">
+                <label class="radio-card">
+                  <input type="radio" name="attendingBrunch" value="yes" checked>
+                  <span class="radio-card-content">
+                    <span class="radio-icon">🥐</span>
+                    <span class="radio-label">Oui, je participe au Brunch</span>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="attendingBrunch" value="no">
+                  <span class="radio-card-content">
+                    <span class="radio-icon">👋</span>
+                    <span class="radio-label">Non, je ne pourrai pas</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Régimes alimentaires -->
+            <div class="form-group">
+              <label for="dietaryRestrictions" class="form-label">Régimes ou allergies alimentaires</label>
+              <input type="text" id="dietaryRestrictions" name="dietaryRestrictions" class="form-control" placeholder="Végétarien, sans gluten, sans lactose, etc. (laisser vide si aucun)">
+            </div>
+
+            <!-- Chanson pour danser -->
+            <div class="form-group">
+              <label for="danceSong" class="form-label">La chanson qui vous fera danser à coup sûr 🎵</label>
+              <input type="text" id="danceSong" name="danceSong" class="form-control" placeholder="Titre et artiste">
+            </div>
+
+            <!-- Message d'amitié / doux mot -->
+            <div class="form-group">
+              <label for="guestNote" class="form-label">Un petit mot pour les mariés (facultatif)</label>
+              <textarea id="guestNote" name="guestNote" rows="3" class="form-control" placeholder="Votre message..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitRsvpBtn">
+              <span class="btn-text">Envoyer ma réponse ✨</span>
+              <span class="btn-spinner" style="display: none;">Envoi en cours...</span>
+            </button>
+          </form>
+
+          <!-- RSVP Confirmation Success Box -->
+          <div class="rsvp-success" id="rsvpSuccess" style="display: none;">
+            <div class="success-icon">💐</div>
+            <h3 class="success-title">Merci pour votre réponse !</h3>
+            <p class="success-message" id="successDetails">
+              Votre confirmation a bien été enregistrée. Nous avons hâte de célébrer ce moment magique avec vous !
+            </p>
+            <button type="button" class="btn btn-outline btn-sm" id="resetRsvpBtn">
+              Modifier ma réponse
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content text-center">
+      <div class="footer-monogram">Eva &amp; Alexis</div>
+      <p class="footer-date">26 Août 2028</p>
+      <div class="footer-divider"></div>
+      <p class="footer-credits">
+        Avec tout notre amour · Site optimisé pour mobile et accessible via QR Code
+      </p>
+      <div class="footer-qr-container">
+        <button type="button" class="qr-preview-toggle" id="qrToggle">
+          📱 Afficher le QR Code
+        </button>
+        <div class="qr-modal" id="qrModal" style="display: none;">
+          <div class="qr-box">
+            <div class="qr-graphic">
+              <!-- Inline QR Code SVG representation for quick scanning -->
+              <svg viewBox="0 0 100 100" width="140" height="140" class="qr-svg">
+                <rect width="100" height="100" fill="#ffffff" rx="8"/>
+                <!-- Corner 1 -->
+                <rect x="10" y="10" width="25" height="25" fill="#4A3560" rx="3"/>
+                <rect x="15" y="15" width="15" height="15" fill="#ffffff" rx="1"/>
+                <rect x="18" y="18" width="9" height="9" fill="#4A3560"/>
+                <!-- Corner 2 -->
+                <rect x="65" y="10" width="25" height="25" fill="#4A3560" rx="3"/>
+                <rect x="70" y="15" width="15" height="15" fill="#ffffff" rx="1"/>
+                <rect x="73" y="18" width="9" height="9" fill="#4A3560"/>
+                <!-- Corner 3 -->
+                <rect x="10" y="65" width="25" height="25" fill="#4A3560" rx="3"/>
+                <rect x="15" y="70" width="15" height="15" fill="#ffffff" rx="1"/>
+                <rect x="18" y="73" width="9" height="9" fill="#4A3560"/>
+                <!-- Data patterns -->
+                <rect x="42" y="12" width="6" height="6" fill="#967BB6"/>
+                <rect x="52" y="18" width="6" height="6" fill="#967BB6"/>
+                <rect x="42" y="26" width="6" height="6" fill="#4A3560"/>
+                <rect x="12" y="44" width="6" height="6" fill="#967BB6"/>
+                <rect x="22" y="52" width="6" height="6" fill="#4A3560"/>
+                <rect x="44" y="44" width="12" height="12" fill="#B5A8D5" rx="2"/>
+                <circle cx="50" cy="50" r="3" fill="#4A3560"/>
+                <rect x="65" y="44" width="6" height="6" fill="#967BB6"/>
+                <rect x="75" y="52" width="6" height="6" fill="#4A3560"/>
+                <rect x="85" y="44" width="6" height="6" fill="#967BB6"/>
+                <rect x="42" y="66" width="6" height="6" fill="#4A3560"/>
+                <rect x="52" y="74" width="6" height="6" fill="#967BB6"/>
+                <rect x="66" y="66" width="6" height="6" fill="#967BB6"/>
+                <rect x="76" y="76" width="6" height="6" fill="#4A3560"/>
+                <rect x="84" y="84" width="6" height="6" fill="#967BB6"/>
+                <rect x="44" y="84" width="8" height="6" fill="#4A3560"/>
+              </svg>
+            </div>
+            <p class="qr-text">Scannez pour ouvrir sur votre mobile</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
